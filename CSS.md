@@ -1,3 +1,5 @@
+Voir aussi [[HTML]]
+
 
 ## snippets utiles
 
@@ -9,3 +11,5 @@ Utiliser: `display: none`
   color: blue;
 }
 ```
+
+cssmatic.com/gradient-generator
