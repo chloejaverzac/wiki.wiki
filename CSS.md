@@ -1,15 +1,15 @@
 Voir aussi [[HTML]]
 
 
-## snippets utiles
-
-Utiliser: `display: none`
+## Position element in a space
 
 ```css
 
-.foo {
-  color: blue;
-}
+/* apply a natural box layout model to all elements, but allowing components to change
+ * https://www.paulirish.com/2012/box-sizing-border-box-ftw/
+ */
+html                 { box-sizing: border-box; }
+*, *:before, *:after { box-sizing: inherit; }
 ```
 
 cssmatic.com/gradient-generator
