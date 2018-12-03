@@ -1,7 +1,7 @@
 Voir aussi [[HTML]], [CSS YE](https://github.com/Offirmo-team/wiki/wiki/css)
 
 
-## Position element in a space
+## Facilite la comprehension de la largeur
 
 To add at the beginning after the html tag
 
