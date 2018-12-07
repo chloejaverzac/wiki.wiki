@@ -18,8 +18,10 @@ cssmatic.com/gradient-generator
 
 CSS VARIABLES
 
+```css
 :root {
   --accent-color: blue;
   --secondary-color: grey;
   --couleur-de-chloe: pink;
 }
+```
