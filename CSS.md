@@ -15,3 +15,11 @@ html                 { box-sizing: border-box; }
 ```
 
 cssmatic.com/gradient-generator
+
+CSS VARIABLES
+
+:root {
+  --accent-color: blue;
+  --secondary-color: grey;
+  --couleur-de-chloe: pink;
+}
